@@ -8,7 +8,7 @@ The work was divided between some of the members of the group, with the Individu
 
 ## Individual Contributions
 - **Emil Ólafsson:** Put in lectures on Cryptography, OSINT/OPSEC, Computer Networks (Part 1 and Part 2)
-, Web Security, AI Security, Principles of Defense, Summary. Also added a page on Terminology Glossary, Tools and Commands to Know for Final Exam (collaborative) and Online Resources Library. Also added Further Studies to the lecture sets.
+, Web Security, AI Security, Principles of Defense, Summary. Also added a page on Terminology Glossary, Tools and Commands to Know for Final Exam (collaborative) and Online Resources Library. Also added Further Studies to the lecture sets and a final pass to make sure that formatting was consistent.
 
 - **Einar Þór:** Put in lecture on Phishing and AI
 
