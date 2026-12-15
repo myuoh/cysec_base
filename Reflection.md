@@ -10,5 +10,7 @@ The work was divided between some of the members of the group, with the Individu
 - **Emil Ólafsson:** Put in lectures on Cryptography, OSINT/OPSEC, Computer Networks (Part 1 and Part 2)
 , Web Security, AI Security, Principles of Defense, Summary. Also added a page on Terminology Glossary, Tools and Commands to Know for Final Exam (collaborative) and Online Resources Library.
 
+- **Einar Þór:** Put in lecture on Phishing and AI
+
 ## Reflection
 The process of making the Knowledge Base was very valuable, extracting important information, taking down notes, adding extra important information and helpful Tools and Commands for the final exam, was a process that helped deepen understanding and spark curiosity about the material. Cyber Security is a field with rapid changes, especially with the rise of AI technology so it is very important to stay curious and continuous learning is a large part of this field. 
